@@ -1,0 +1,197 @@
+{
+  "nav": {
+    "dashboard": "Dashboard",
+    "chat": "Chat",
+    "meals": "Meals",
+    "planner": "Planner",
+    "health": "Health",
+    "challenges": "Challenges",
+    "groups": "Groups",
+    "network": "Network",
+    "notifications": "Notifications",
+    "settings": "Settings"
+  },
+  "auth": {
+    "login": "Log in",
+    "register": "Create account",
+    "email": "Email",
+    "password": "Password",
+    "firstName": "First name",
+    "forgotPassword": "Forgot password?",
+    "noAccount": "Don’t have an account?",
+    "hasAccount": "Already have an account?",
+    "verifyEmail": "Verify your email",
+    "verifyMessage": "We sent you a confirmation link. Please check your inbox."
+  },
+  "onboarding": {
+    "hook": "Plan meals your whole family will actually enjoy",
+    "hookSub": "From pantry ideas to gentle health nudges, Zara keeps everyone in sync.",
+    "hookCta": "Start planning",
+    "selectLanguage": "Select your language",
+    "promise": "We make meals easier, healthier, and more joyful.",
+    "promiseCta": "Meet Zara",
+    "step1": "Create your house",
+    "step2": "Add your family members",
+    "step3": "Set food preferences",
+    "step4": "Choose your health goals",
+    "step5": "Start your first plan",
+    "readyCta": "You’re ready"
+  },
+  "house": {
+    "nameLabel": "House name",
+    "namePlaceholder": "The Smith Family",
+    "aiNameLabel": "AI assistant name",
+    "aiNamePlaceholder": "Zara",
+    "aiGreeting": "Hi! I’m Zara, your family meal guide.",
+    "codeLabel": "House code",
+    "codeCopy": "Copy code",
+    "inviteLink": "Invite link",
+    "shareWhatsapp": "Share on WhatsApp",
+    "addManually": "Add manually",
+    "skipForNow": "Skip for now"
+  },
+  "members": {
+    "admin": "Admin",
+    "coAdmin": "Co-admin",
+    "adult": "Adult",
+    "child": "Child",
+    "guest": "Guest",
+    "approve": "Approve",
+    "remove": "Remove",
+    "promote": "Promote",
+    "addMember": "Add member",
+    "relationship": "Relationship",
+    "relationships": {
+      "parent": "Parent",
+      "partner": "Partner",
+      "child": "Child",
+      "sibling": "Sibling",
+      "grandparent": "Grandparent",
+      "grandchild": "Grandchild",
+      "friend": "Friend",
+      "other": "Other"
+    }
+  },
+  "meals": {
+    "breakfast": "Breakfast",
+    "lunch": "Lunch",
+    "dinner": "Dinner",
+    "snack": "Snack",
+    "statuses": {
+      "suggested": "Suggested",
+      "voted": "Voted",
+      "approved": "Approved",
+      "cooked": "Cooked",
+      "skipped": "Skipped"
+    },
+    "openVoting": "Open voting",
+    "closeVoting": "Close voting",
+    "askZara": "Ask Zara",
+    "cookThis": "Cook this",
+    "skip": "Skip",
+    "membersWillLove": "Members will love this",
+    "calories": "Calories",
+    "cookTime": "Cook time"
+  },
+  "health": {
+    "calories": "Calories",
+    "protein": "Protein",
+    "carbs": "Carbs",
+    "fat": "Fat",
+    "fibre": "Fibre",
+    "water": "Water",
+    "goal": "Goal",
+    "consumed": "Consumed",
+    "remaining": "Remaining",
+    "logMeal": "Log meal",
+    "glasses": "Glasses",
+    "ml": "ml"
+  },
+  "challenges": {
+    "active": "Active",
+    "available": "Available",
+    "create": "Create challenge",
+    "join": "Join",
+    "checkin": "Check in",
+    "didYouComplete": "Did you complete it?",
+    "yes": "Yes",
+    "no": "No",
+    "leaderboard": "Leaderboard",
+    "streak": "Streak",
+    "score": "Score"
+  },
+  "groups": {
+    "create": "Create group",
+    "join": "Join group",
+    "enterCode": "Enter code",
+    "types": {
+      "friends": "Friends",
+      "office": "Office",
+      "college": "College",
+      "custom": "Custom"
+    },
+    "members": "Members"
+  },
+  "notifications": {
+    "markAllRead": "Mark all as read",
+    "empty": "No notifications yet",
+    "types": {
+      "meal_suggestion": "Meal suggestion",
+      "vote_reminder": "Vote reminder",
+      "challenge_update": "Challenge update",
+      "health_tip": "Health tip",
+      "membership": "Membership"
+    }
+  },
+  "nightReport": {
+    "title": "Tonight's report",
+    "approve": "Approve",
+    "edit": "Edit",
+    "reject": "Reject",
+    "approveAll": "Approve all",
+    "autoRules": "Auto-rules",
+    "pending": "Pending",
+    "reviewNow": "Review now"
+  },
+  "achievements": {
+    "mealStarter": "First meal planned",
+    "waterHero": "Water hero",
+    "healthyStreak": "Healthy streak",
+    "familyChef": "Family chef",
+    "challengeChamp": "Challenge champion",
+    "budgetKeeper": "Budget keeper",
+    "groupConnector": "Group connector",
+    "nightlyHelper": "Nightly helper"
+  },
+  "settings": {
+    "language": "Language",
+    "notifications": "Notifications",
+    "calorieGoal": "Calorie goal",
+    "waterGoal": "Water goal",
+    "changePassword": "Change password",
+    "leaveHouse": "Leave house",
+    "deleteAccount": "Delete account",
+    "save": "Save"
+  },
+  "errors": {
+    "required": "This field is required",
+    "invalidEmail": "Please enter a valid email",
+    "passwordShort": "Password must be at least 8 characters",
+    "networkError": "Network error. Please try again.",
+    "unauthorized": "You are not authorized to continue"
+  },
+  "common": {
+    "loading": "Loading",
+    "save": "Save",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "delete": "Delete",
+    "edit": "Edit",
+    "back": "Back",
+    "next": "Next",
+    "done": "Done",
+    "share": "Share",
+    "copy": "Copy",
+    "copied": "Copied"
+  }
+}

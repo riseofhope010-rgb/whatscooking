@@ -1,0 +1,197 @@
+{
+  "nav": {
+    "dashboard": "لوحة القيادة",
+    "chat": "الدردشة",
+    "meals": "الوجبات",
+    "planner": "المخطط",
+    "health": "الصحة",
+    "challenges": "التحديات",
+    "groups": "المجموعات",
+    "network": "الشبكة",
+    "notifications": "الإشعارات",
+    "settings": "الإعدادات"
+  },
+  "auth": {
+    "login": "تسجيل الدخول",
+    "register": "إنشاء حساب",
+    "email": "البريد الإلكتروني",
+    "password": "كلمة المرور",
+    "firstName": "الاسم الأول",
+    "forgotPassword": "هل نسيت كلمة المرور؟",
+    "noAccount": "ليس لديك حساب؟",
+    "hasAccount": "هل لديك حساب بالفعل؟",
+    "verifyEmail": "تحقق من بريدك الإلكتروني",
+    "verifyMessage": "أرسلنا لك رابط تأكيد. يرجى التحقق من صندوق الوارد الخاص بك."
+  },
+  "onboarding": {
+    "hook": "خطّط لوجبات ستحبها العائلة كلها فعلاً",
+    "hookSub": "من أفكار المخزن إلى التلميحات الصحية اللطيفة، تساعد زارا الجميع على التوافق.",
+    "hookCta": "ابدأ التخطيط",
+    "selectLanguage": "اختر لغتك",
+    "promise": "نجعل الوجبات أسهل وأ healthier وأكثر بهجة.",
+    "promiseCta": "التعرف على زارا",
+    "step1": "أنشئ منزلك",
+    "step2": "أضف أفراد عائلتك",
+    "step3": "حدد تفضيلات الطعام",
+    "step4": "اختر أهدافك الصحية",
+    "step5": "ابدأ خطتك الأولى",
+    "readyCta": "أنت جاهز"
+  },
+  "house": {
+    "nameLabel": "اسم البيت",
+    "namePlaceholder": "عائلة سميث",
+    "aiNameLabel": "اسم المساعد الذكي",
+    "aiNamePlaceholder": "زارا",
+    "aiGreeting": "مرحبًا! أنا زارا، مرشدة وجبات عائلتك.",
+    "codeLabel": "رمز البيت",
+    "codeCopy": "نسخ الرمز",
+    "inviteLink": "رابط الدعوة",
+    "shareWhatsapp": "مشاركة عبر واتساب",
+    "addManually": "إضافة يدويًا",
+    "skipForNow": "تخطي الآن"
+  },
+  "members": {
+    "admin": "مدير",
+    "coAdmin": "مساعد مدير",
+    "adult": "بالغ",
+    "child": "طفل",
+    "guest": "ضيف",
+    "approve": "الموافقة",
+    "remove": "إزالة",
+    "promote": "ترقية",
+    "addMember": "إضافة عضو",
+    "relationship": "العلاقة",
+    "relationships": {
+      "parent": "والد",
+      "partner": "شريك",
+      "child": "طفل",
+      "sibling": "أخ أو أخت",
+      "grandparent": "جد أو جدة",
+      "grandchild": "حفيد",
+      "friend": "صديق",
+      "other": "أخرى"
+    }
+  },
+  "meals": {
+    "breakfast": "إفطار",
+    "lunch": "غداء",
+    "dinner": "عشاء",
+    "snack": "وجبة خفيفة",
+    "statuses": {
+      "suggested": "مقترح",
+      "voted": "تم التصويت",
+      "approved": "معتمد",
+      "cooked": "مُعدَّة",
+      "skipped": "تم تخطيها"
+    },
+    "openVoting": "فتح التصويت",
+    "closeVoting": "إغلاق التصويت",
+    "askZara": "اسأل زارا",
+    "cookThis": "اطبخ هذا",
+    "skip": "تخطي",
+    "membersWillLove": "سحببه الأعضاء هذا",
+    "calories": "السعرات",
+    "cookTime": "وقت الطبخ"
+  },
+  "health": {
+    "calories": "السعرات",
+    "protein": "البروتين",
+    "carbs": "الكربوهيدرات",
+    "fat": "الدهون",
+    "fibre": "الألياف",
+    "water": "الماء",
+    "goal": "الهدف",
+    "consumed": "المستهلك",
+    "remaining": "المتبقي",
+    "logMeal": "تسجيل الوجبة",
+    "glasses": "أكواب",
+    "ml": "مل"
+  },
+  "challenges": {
+    "active": "نشط",
+    "available": "متاح",
+    "create": "إنشاء تحدي",
+    "join": "انضمام",
+    "checkin": "تسجيل الدخول",
+    "didYouComplete": "هل أنجزته؟",
+    "yes": "نعم",
+    "no": "لا",
+    "leaderboard": "لوحة الترتيب",
+    "streak": "السلسلة",
+    "score": "الدرجة"
+  },
+  "groups": {
+    "create": "إنشاء مجموعة",
+    "join": "الانضمام إلى مجموعة",
+    "enterCode": "أدخل الرمز",
+    "types": {
+      "friends": "أصدقاء",
+      "office": "مكتب",
+      "college": "جامعة",
+      "custom": "مخصص"
+    },
+    "members": "الأعضاء"
+  },
+  "notifications": {
+    "markAllRead": "تحديد الكل كمقروء",
+    "empty": "لا توجد إشعارات بعد",
+    "types": {
+      "meal_suggestion": "اقتراح وجبة",
+      "vote_reminder": "تذكير بالتصويت",
+      "challenge_update": "تحديث التحدي",
+      "health_tip": "معلومة صحية",
+      "membership": "العضوية"
+    }
+  },
+  "nightReport": {
+    "title": "تقرير الليلة",
+    "approve": "موافقة",
+    "edit": "تعديل",
+    "reject": "رفض",
+    "approveAll": "الموافقة على الكل",
+    "autoRules": "القواعد التلقائية",
+    "pending": "قيد الانتظار",
+    "reviewNow": "مراجعة الآن"
+  },
+  "achievements": {
+    "mealStarter": "أول وجبة مخططة",
+    "waterHero": "بطل الماء",
+    "healthyStreak": "سلسلة صحية",
+    "familyChef": "طاهي العائلة",
+    "challengeChamp": "بطل التحديات",
+    "budgetKeeper": "حافظ الميزانية",
+    "groupConnector": "موصل المجموعة",
+    "nightlyHelper": "مساعد الليلة"
+  },
+  "settings": {
+    "language": "اللغة",
+    "notifications": "الإشعارات",
+    "calorieGoal": "هدف السعرات",
+    "waterGoal": "هدف الماء",
+    "changePassword": "تغيير كلمة المرور",
+    "leaveHouse": "مغادرة البيت",
+    "deleteAccount": "حذف الحساب",
+    "save": "حفظ"
+  },
+  "errors": {
+    "required": "هذا الحقل مطلوب",
+    "invalidEmail": "يرجى إدخال بريد إلكتروني صحيح",
+    "passwordShort": "يجب أن تكون كلمة المرور 8 أحرف على الأقل",
+    "networkError": "خطأ في الشبكة. يرجى المحاولة مرة أخرى.",
+    "unauthorized": "أنت غير مصرح لك بالمتابعة"
+  },
+  "common": {
+    "loading": "جاري التحميل",
+    "save": "حفظ",
+    "cancel": "إلغاء",
+    "confirm": "تأكيد",
+    "delete": "حذف",
+    "edit": "تعديل",
+    "back": "العودة",
+    "next": "التالي",
+    "done": "تم",
+    "share": "مشاركة",
+    "copy": "نسخ",
+    "copied": "تم النسخ"
+  }
+}
